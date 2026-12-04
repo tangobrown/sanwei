@@ -192,10 +192,9 @@ export function GalleryBrowser() {
                 sizes="(max-width: 900px) 100vw, 860px"
                 className="h-[min(62vh,720px)] w-full"
               />
-              <div className="flex items-baseline gap-4 px-2 pb-1 pt-4">
-                <span className="text-[13px] tracking-[0.1em] text-steel">{galleryRef(open.ref)}</span>
-                <span className="text-[16px] font-semibold">{open.name}</span>
-              </div>
+              {/* The number alone, as on the card. The part is named in the
+                  image's alt text and in the dialog's own label. */}
+              <p className="px-2 pb-1 pt-4 text-[13px] tracking-[0.1em] text-steel">{galleryRef(open.ref)}</p>
             </div>
 
             <div className="mt-4 flex items-center justify-between">
