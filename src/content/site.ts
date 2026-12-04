@@ -75,8 +75,10 @@ export const offices = {
 
 export const salesEmail = "sales@sanwei-asia.com";
 
-/** Destinations are TBC by the client; they resolve to the contact page for now. */
+/** The policy is a real page; the rest are TBC by the client and resolve to
+ *  the contact page for now. */
 export const footerDocuments: NavLink[] = [
+  { label: "Privacy policy", href: "/privacy" },
   { label: "Terms & Conditions", href: "/contact" },
   { label: "Code of Conduct", href: "/contact" },
   { label: "一般採購條款與條件", href: "/contact" },

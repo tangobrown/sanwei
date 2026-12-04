@@ -80,9 +80,17 @@ export function Footer() {
        */}
       <div className="mt-[52px] flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-t border-rule-dark pt-6">
         <p>&copy; Copyright {new Date().getFullYear()} - Sanwei Asia Ltd. All rights reserved.</p>
-        <Link href="/privacy" className="transition-colors duration-[180ms] hover:text-accent-soft">
-          Privacy policy
-        </Link>
+        <p>
+          Crafted by{" "}
+          <a
+            href="https://tangobrown.com"
+            target="_blank"
+            rel="noreferrer"
+            className="transition-colors duration-[180ms] hover:text-accent-soft"
+          >
+            Tango Brown
+          </a>
+        </p>
       </div>
     </footer>
   );
