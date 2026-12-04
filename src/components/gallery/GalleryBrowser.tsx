@@ -128,9 +128,9 @@ export function GalleryBrowser() {
                   className="aspect-square transition-opacity duration-[180ms] hover:opacity-90"
                 />
               </button>
-              <figcaption className="px-5 py-4 max-sm:px-3">
-                <span className="text-[12px] tracking-[0.1em] text-steel">{galleryRef(item.ref)}</span>
-                <span className="mt-[2px] block text-[15px] font-semibold">{item.name}</span>
+              {/* The number alone; the part is named in its alt text and the lightbox. */}
+              <figcaption className="px-5 py-4 text-[13px] tracking-[0.1em] text-steel max-sm:px-3">
+                {galleryRef(item.ref)}
               </figcaption>
             </figure>
           ))}
