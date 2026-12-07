@@ -74,7 +74,7 @@ export function ContactForm() {
         <button
           type="button"
           onClick={() => setStatus("idle")}
-          className="mt-8 self-start text-[14px] font-semibold text-accent transition-colors duration-[180ms] hover:text-ink"
+          className="mt-8 cursor-pointer self-start text-[14px] font-semibold text-accent transition-colors duration-[180ms] hover:text-ink"
         >
           Send another enquiry
         </button>
@@ -242,17 +242,14 @@ export function ContactForm() {
           </div>
         ) : null}
 
-        <div className="flex flex-wrap items-center gap-5">
-          <button
-            type="submit"
-            disabled={status === "submitting"}
-            className="inline-flex items-center gap-[10px] rounded-pill bg-ink px-[30px] py-4 text-[15px] font-semibold text-white transition-colors duration-[180ms] enabled:hover:bg-accent disabled:opacity-70"
-          >
-            {status === "submitting" ? "Sending…" : "Send enquiry"}
-            <ArrowRight size={20} />
-          </button>
-          <p className="text-[13px] text-steel">Delivered by Postmark</p>
-        </div>
+        <button
+          type="submit"
+          disabled={status === "submitting"}
+          className="inline-flex items-center gap-[10px] rounded-pill bg-ink px-[30px] py-4 text-[15px] font-semibold text-white transition-colors duration-[180ms] enabled:cursor-pointer enabled:hover:bg-accent disabled:opacity-70"
+        >
+          {status === "submitting" ? "Sending…" : "Send enquiry"}
+          <ArrowRight size={20} />
+        </button>
       </form>
     </div>
   );
