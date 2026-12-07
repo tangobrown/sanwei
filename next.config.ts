@@ -24,6 +24,7 @@ const legacyRedirects: { source: string; destination: string }[] = [
   { source: "/our-process", destination: "/process" },
   { source: "/contact-us", destination: "/contact" },
   { source: "/gallery-2", destination: "/gallery" },
+  { source: "/privacy-policy", destination: "/privacy" },
 ];
 
 const nextConfig: NextConfig = {
