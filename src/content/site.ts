@@ -75,14 +75,14 @@ export const offices = {
 
 export const salesEmail = "sales@sanwei-asia.com";
 
-/** The policy is a real page; the rest are TBC by the client and resolve to
- *  the contact page for now. */
+/** The policy is a page; the four documents are PDFs under `public/documents`,
+ *  which the footer opens in a new tab. */
 export const footerDocuments: NavLink[] = [
   { label: "Privacy policy", href: "/privacy" },
-  { label: "Terms & Conditions", href: "/contact" },
-  { label: "Code of Conduct", href: "/contact" },
-  { label: "一般採購條款與條件", href: "/contact" },
-  { label: "供應商行為規範", href: "/contact" },
+  { label: "Terms & Conditions", href: "/documents/sanwei-general-terms-and-conditions-en.pdf" },
+  { label: "Code of Conduct", href: "/documents/sanwei-supplier-code-of-conduct-en.pdf" },
+  { label: "一般採購條款與條件", href: "/documents/sanwei-general-terms-and-conditions-zh.pdf" },
+  { label: "供應商行為規範", href: "/documents/sanwei-supplier-code-of-conduct-zh.pdf" },
 ];
 
 export const groupBlurb = {

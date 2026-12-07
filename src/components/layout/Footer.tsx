@@ -48,13 +48,23 @@ export function Footer() {
         <div>
           <h2 className="mb-3 text-[15px] font-semibold text-on-dark">Documents</h2>
           <ul>
-            {footerDocuments.map((doc) => (
-              <li key={doc.label}>
-                <Link href={doc.href} className="transition-colors duration-[180ms] hover:text-accent-soft">
-                  {doc.label}
-                </Link>
-              </li>
-            ))}
+            {footerDocuments.map((doc) => {
+              const className = "transition-colors duration-[180ms] hover:text-accent-soft";
+              return (
+                <li key={doc.label}>
+                  {/* The PDFs open in a new tab so the reader keeps the site. */}
+                  {doc.href.endsWith(".pdf") ? (
+                    <a href={doc.href} target="_blank" rel="noreferrer" className={className}>
+                      {doc.label}
+                    </a>
+                  ) : (
+                    <Link href={doc.href} className={className}>
+                      {doc.label}
+                    </Link>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
 
